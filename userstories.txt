@@ -1,0 +1,39 @@
+US-01: As a customer, I want to add items to my shopping cart so that I can review them before checkout.
+
+US-02: As a customer, I want to place a shopping order so that I can purchase products.
+
+US-03: As a customer, I want to write reviews for products so that other shoppers can see my feedback.
+
+US-04: As a seller, I want to list my products so that customers can purchase them.
+
+US-05: As a customer, I want to save products to my wishlist so that I can buy them later.
+
+US-06: As a customer, I want to track my delivery status so that I know when my order will arrive.
+
+US-07: As a customer, I want to apply a coupon code so that I can get a discount on my order.
+
+US-08: As an admin, I want to generate transaction reports so that I can analyze sales data.
+
+US-09: As a customer, I want to return a product and get a refund so that I can exchange defective items.
+
+US-10: As a customer, I want to view products by category so that I can find items I'm interested in.
+
+US-11: As a customer, I want to see product inventory levels so that I know if items are in stock.
+
+US-12: As a customer, I want to make a payment for my order so that I can complete my purchase.
+
+US-13: As a customer, I want to view product prices so that I can compare costs.
+
+US-14: As a customer, I want to update my contact address so that deliveries go to the right location.
+
+US-15: As a customer, I want to chat with a seller so that I can ask questions about a product.
+
+US-16: As a seller, I want to see which category my products belong to so that they're properly organized.
+
+US-17: As a delivery driver, I want to update delivery status so that customers know their package location.
+
+US-18: As an admin, I want to view all orders for a customer so that I can handle support requests.
+
+US-19: As a customer, I want to choose my payment method (credit card, PayPal) so that I can pay conveniently.
+
+US-20: As a customer, I want to see my payment history so that I can track my spending.
